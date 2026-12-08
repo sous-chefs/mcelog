@@ -2,6 +2,13 @@
 
 This file is used to list changes made in each version of the mcelog cookbook.
 
+## [3.0.1](https://github.com/sous-chefs/mcelog/compare/v3.0.0...v3.0.1) (2026-12-08)
+
+
+### Bug Fixes
+
+* **ci:** grant PR title validation access ([9f0fa06](https://github.com/sous-chefs/mcelog/commit/9f0fa069da2fa5ed49c6d8b0003f1fbbf482855a))
+
 ## [3.0.0](https://github.com/sous-chefs/mcelog/compare/v2.2.4...v3.0.0) (2026-04-29)
 
 
